@@ -1,0 +1,40 @@
+/* City list: buttons that wrap on a narrow screen. */
+
+.city-list h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #5d6f7c;
+}
+
+.city-list__items {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.city-list__button {
+  padding: 0.6rem 1.1rem;
+  border: 1px solid #c8d2d8;
+  border-radius: 8px;
+  background-color: #ffffff;
+  color: #16222b;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.city-list__button:hover {
+  border-color: #0f6d8a;
+  color: #0f6d8a;
+}
+
+.city-list__button--active {
+  background-color: #0f6d8a;
+  border-color: #0f6d8a;
+  color: #ffffff;
+}

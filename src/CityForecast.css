@@ -1,0 +1,83 @@
+/* Forecast panel. The details block is given generous top spacing so the
+   scroll triggered by useRef has somewhere to travel to. */
+
+.forecast {
+  margin-top: 1.75rem;
+  padding: 1.25rem;
+  background-color: #ffffff;
+  border: 1px solid #dde4e8;
+  border-radius: 10px;
+}
+
+.forecast__back {
+  padding: 0.35rem 0.7rem;
+  margin-bottom: 1rem;
+  border: 1px solid #c8d2d8;
+  border-radius: 6px;
+  background-color: transparent;
+  color: #5d6f7c;
+  font: inherit;
+  font-size: 0.875rem;
+  cursor: pointer;
+}
+
+.forecast__back:hover {
+  border-color: #0f6d8a;
+  color: #0f6d8a;
+}
+
+.forecast__city {
+  margin: 0 0 0.25rem;
+  font-size: 1.5rem;
+}
+
+.forecast__summary {
+  margin: 0 0 1rem;
+  font-size: 1.125rem;
+  color: #0f6d8a;
+  font-weight: 600;
+}
+
+.forecast__loading {
+  margin: 0;
+  color: #5d6f7c;
+}
+
+.forecast__error {
+  margin: 0;
+  padding: 0.75rem;
+  border-radius: 6px;
+  background-color: #fbe9e2;
+  color: #8d3615;
+}
+
+.forecast__details-btn {
+  padding: 0.55rem 1rem;
+  border: 0;
+  border-radius: 8px;
+  background-color: #0f6d8a;
+  color: #ffffff;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.forecast__details-btn:hover {
+  background-color: #0b5469;
+}
+
+.forecast__details {
+  margin-top: 60vh;
+  padding-top: 1rem;
+  border-top: 1px solid #eef1f3;
+}
+
+.forecast__details h3 {
+  margin: 0 0 0.35rem;
+  font-size: 1rem;
+}
+
+.forecast__details p {
+  margin: 0;
+  color: #3c4a55;
+}
